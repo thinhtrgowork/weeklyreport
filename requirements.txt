@@ -1,0 +1,16 @@
+streamlit
+pandas
+plotly
+openpyxl
+XlsxWriter
+numpy
+duckdb
+pyarrow
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+pydrive2
+matplotlib
+gspread
+gspread-dataframe
